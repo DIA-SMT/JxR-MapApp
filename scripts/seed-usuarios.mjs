@@ -1,5 +1,5 @@
 /**
- * Seed de usuarios de JxR MapApp — idempotente.
+ * Seed de usuarios de El mapa rosa — idempotente.
  * Crea el superadmin y los admins 1–6 con contraseña inicial temporal;
  * todos deben cambiarla en su primer ingreso (debe_cambiar_password).
  *

@@ -87,7 +87,7 @@ await pag.evaluate(() => {
   d.dispatchEvent(new Event("input", { bubbles: true }));
 });
 await ponerValor("381", "381 155 123456");
-await ponerValor(null, "JxR\nFrente Tucumán Primero\nLa Libertad Avanza\nUnidos por Tucumán", "textarea");
+await ponerValor(null, "Nuestra lista\nFrente Tucumán Primero\nLa Libertad Avanza\nUnidos por Tucumán", "textarea");
 await dormir(600);
 await clickTexto("Guardar configuración");
 await esperar("Guardado", 25000);

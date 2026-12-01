@@ -25,7 +25,7 @@ const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 async function geocodificar(consulta) {
   const url = `https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=ar&q=${encodeURIComponent(consulta)}`;
   const res = await fetch(url, {
-    headers: { "User-Agent": `JxR-MapApp/1.0 (geocodificacion de escuelas de votacion${process.env.CONTACTO_NOMINATIM ? `; contacto: ${process.env.CONTACTO_NOMINATIM}` : ""})` },
+    headers: { "User-Agent": `ElMapaRosa/1.0 (geocodificacion de escuelas de votacion${process.env.CONTACTO_NOMINATIM ? `; contacto: ${process.env.CONTACTO_NOMINATIM}` : ""})` },
   });
   if (!res.ok) return null;
   const datos = await res.json();

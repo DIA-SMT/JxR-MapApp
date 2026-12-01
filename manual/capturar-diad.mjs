@@ -28,7 +28,7 @@ await admin.from("diad_config").update({
   mesas_esperadas: 1087,
   meta_votos: 20000,
   telefono_comando: "381 5123456",
-  listas: ["JxR", "Frente Tucumán Primero", "La Libertad Avanza", "Unidos por Tucumán"],
+  listas: ["Nuestra lista", "Frente Tucumán Primero", "La Libertad Avanza", "Unidos por Tucumán"],
   cortes: ["10:00", "12:00", "14:00", "16:00", "18:00"],
   activa: true,
 }).eq("id", 1);
@@ -58,7 +58,7 @@ await admin.from("diad_incidencias").insert([
 ]);
 await admin.from("diad_cargas").insert(
   mesas.slice(0, 5).map((m, i) => {
-    const votos = { JxR: 120 + i * 7, "Frente Tucumán Primero": 110 + i * 5, "La Libertad Avanza": 55, "Unidos por Tucumán": 22 };
+    const votos = { "Nuestra lista": 120 + i * 7, "Frente Tucumán Primero": 110 + i * 5, "La Libertad Avanza": 55, "Unidos por Tucumán": 22 };
     const total = Object.values(votos).reduce((a, v) => a + v, 0) + 6 + 3;
     return { mesa: m.mesa, circuito: m.circuito ?? "", escuela: m.escuela ?? "", electores: m.electores, votos, blancos: 6, nulos: 3, total };
   }),

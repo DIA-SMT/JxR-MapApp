@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 /*
- * Sistema visual JxR — centro de comando territorial.
- * Marca JxR: rosa #E14F82 + azul marino #14213D (isotipo "JxR").
+ * Sistema visual de El mapa rosa — centro de comando territorial.
+ * Marca El mapa rosa: rosa #E14F82 + azul marino #14213D (isotipo: mapa plegado con pin).
  * Dos temas: oscuro (default) y claro (clase .claro en <html>).
  * Herencia técnica de CIMBA para el mapa (avenidas, capas).
  */
@@ -146,7 +146,7 @@ body {
   scrollbar-color: var(--t-borde-2) transparent;
 }
 
-/* Barrido de radar del glifo JxR */
+/* Barrido de radar del glifo de la marca */
 @keyframes barrido {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }

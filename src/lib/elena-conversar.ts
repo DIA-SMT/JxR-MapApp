@@ -53,7 +53,7 @@ export async function conversarConElena(
       headers: {
         authorization: `Bearer ${apiKey}`,
         "content-type": "application/json",
-        "x-title": "JxR Elena",
+        "x-title": "El mapa rosa - Elena",
       },
       body: JSON.stringify({
         model: modelo,

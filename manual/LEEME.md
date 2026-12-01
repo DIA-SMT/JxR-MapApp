@@ -1,6 +1,6 @@
 # Manual de uso — cómo se genera
 
-El PDF (`Manual de uso - JxR Comando Territorial.pdf`, en la raíz) se arma en cuatro pasos.
+El PDF (`Manual de uso - El mapa rosa.pdf`, en la raíz) se arma en cuatro pasos.
 Todos necesitan el **servidor de desarrollo corriendo** en `localhost:3400` y un usuario
 del sistema con sesión válida (los scripts crean y usan uno propio).
 

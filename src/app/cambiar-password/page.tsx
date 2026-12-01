@@ -3,7 +3,7 @@
 import { KeyRound, ShieldCheck } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { LogoJxR } from "@/components/marca";
+import { LogoMapaRosa } from "@/components/marca";
 import { crearClienteNavegador } from "@/lib/supabase/cliente";
 
 /**
@@ -59,7 +59,7 @@ export default function PaginaCambiarPassword() {
     <main className="fondo-grilla flex min-h-screen items-center justify-center p-4">
       <div className="panel-vidrio w-full max-w-sm rounded-2xl p-8">
         <div className="mb-3 flex justify-center">
-          <LogoJxR tam={40} />
+          <LogoMapaRosa tam={40} />
         </div>
         <div className="mb-5 flex items-start gap-2.5 rounded-xl border border-amarillo/30 bg-amarillo/10 px-3 py-2.5">
           <ShieldCheck size={16} className="mt-0.5 shrink-0 text-amarillo" />

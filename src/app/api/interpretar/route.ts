@@ -73,7 +73,7 @@ export async function POST(req: NextRequest) {
       headers: {
         authorization: `Bearer ${apiKey}`,
         "content-type": "application/json",
-        "x-title": "JxR Busqueda",
+        "x-title": "El mapa rosa - Busqueda",
       },
       body: JSON.stringify({
         model: process.env.OPENROUTER_MODEL ?? "anthropic/claude-haiku-4.5",

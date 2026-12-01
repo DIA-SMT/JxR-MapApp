@@ -360,7 +360,7 @@ function Configuracion({
           value={listasTexto}
           onChange={(e) => setListasTexto(e.target.value)}
           rows={7}
-          placeholder={"JxR\nFrente Tucumán Primero\nLa Libertad Avanza"}
+          placeholder={"Nuestra lista\nFrente Tucumán Primero\nLa Libertad Avanza"}
           className={`resize-y ${campo}`}
         />
         <p className="mt-1 text-[10px] text-texto-3">

@@ -4,7 +4,7 @@ import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
 
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
-const SALIDA = "Manual de uso - JxR Comando Territorial.pdf";
+const SALIDA = "Manual de uso - El mapa rosa.pdf";
 
 const navegador = await puppeteer.launch({
   executablePath: CHROME,

@@ -24,7 +24,7 @@ const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.
 
 const BBOX = { lonMin: -65.36, lonMax: -65.1, latMin: -26.95, latMax: -26.72 };
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
-const UA = `JxR-MapApp/1.0 (geocodificacion de escuelas de votacion${process.env.CONTACTO_NOMINATIM ? `; contacto: ${process.env.CONTACTO_NOMINATIM}` : ""})`;
+const UA = `ElMapaRosa/1.0 (geocodificacion de escuelas de votacion${process.env.CONTACTO_NOMINATIM ? `; contacto: ${process.env.CONTACTO_NOMINATIM}` : ""})`;
 const enBbox = (lat, lon) => lat >= BBOX.latMin && lat <= BBOX.latMax && lon >= BBOX.lonMin && lon <= BBOX.lonMax;
 
 async function nominatimEstructurado(street) {

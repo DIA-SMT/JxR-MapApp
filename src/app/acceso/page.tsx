@@ -3,7 +3,7 @@
 import { LockKeyhole, LogIn, Mail } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { LogoJxR } from "@/components/marca";
+import { LogoMapaRosa } from "@/components/marca";
 import { crearClienteNavegador } from "@/lib/supabase/cliente";
 
 export default function PaginaAcceso() {
@@ -36,7 +36,7 @@ export default function PaginaAcceso() {
     <main className="fondo-grilla flex min-h-screen items-center justify-center p-4">
       <div className="panel-vidrio w-full max-w-sm rounded-2xl p-8">
         <div className="mb-2 flex justify-center">
-          <LogoJxR tam={44} />
+          <LogoMapaRosa tam={44} />
         </div>
         <p className="mb-6 text-center text-xs text-texto-2">
           Asignación de distritos y circuitos electorales
@@ -55,7 +55,7 @@ export default function PaginaAcceso() {
               autoComplete="username"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin1@jxr.com"
+              placeholder="tu@correo.com"
               className="w-full rounded-xl border border-borde-2 bg-panel-2 px-3 py-2.5 text-sm outline-none placeholder:text-texto-3 focus:border-rosa/60"
             />
           </label>

@@ -96,7 +96,7 @@ export function FichaImpresa({ codigo }: { codigo: string }) {
       {/* Encabezado */}
       <div className="mb-3 flex items-end justify-between border-b-2 border-neutral-900 pb-2">
         <div>
-          <div className="text-[10px] font-bold tracking-widest text-neutral-500 uppercase">JxR · Comando Territorial</div>
+          <div className="text-[10px] font-bold tracking-widest text-neutral-500 uppercase">El mapa rosa · Comando territorial</div>
           <h1 className="text-2xl font-black">Circuito {codigo}</h1>
         </div>
         <div className="text-right text-[10px] text-neutral-500">

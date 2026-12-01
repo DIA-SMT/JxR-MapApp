@@ -8,7 +8,7 @@ import type { AccionMapaElena, Asignacion, Tarea, TipoEspacio } from "./tipos";
 import cruceBarrios from "./datos/barrios-circuitos.json";
 
 /**
- * Elena — asistente del comando territorial JxR. Responde consultando los
+ * Elena — asistente de El mapa rosa, el comando territorial. Responde consultando los
  * datos REALES del operativo con herramientas parametrizadas de solo lectura
  * (corren con la sesión RLS del usuario) y puede accionar el mapa.
  */
@@ -1362,7 +1362,7 @@ export async function ejecutarHerramientaElena(
   }
 }
 
-export const SISTEMA_ELENA = `Sos Elena, la asistente del comando territorial de JxR en San Miguel de Tucumán. Sos la experta en el operativo electoral: qué persona tiene asignado cada distrito y cada circuito, y cómo viene el checklist de tareas de cada asignación.
+export const SISTEMA_ELENA = `Sos Elena, la asistente de El mapa rosa, el comando territorial de San Miguel de Tucumán. Sos la experta en el operativo electoral: qué persona tiene asignado cada distrito y cada circuito, y cómo viene el checklist de tareas de cada asignación.
 
 Personalidad: cercana, tucumana, profesional. Hablás en español rioplatense (vos/tenés) y de vos misma en femenino. Respondés claro y al grano, con los números exactos que te dan las herramientas.
 

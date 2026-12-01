@@ -19,21 +19,21 @@ const DESCRIPCION =
 
 export const metadata: Metadata = {
   // Base para que los og:image/íconos salgan con URL absoluta en los previews
-  metadataBase: new URL("https://jxr-mapapp.vercel.app"),
-  title: { default: "JxR · Comando Territorial", template: "%s · JxR Comando Territorial" },
+  metadataBase: new URL("https://elmaparosa.2-25-185-242.sslip.io"),
+  title: { default: "El mapa rosa · Comando territorial", template: "%s · El mapa rosa" },
   description: DESCRIPCION,
-  applicationName: "JxR Comando Territorial",
+  applicationName: "El mapa rosa",
   openGraph: {
     type: "website",
     locale: "es_AR",
     url: "/",
-    siteName: "JxR Comando Territorial",
-    title: "JxR · Comando Territorial",
+    siteName: "El mapa rosa",
+    title: "El mapa rosa · Comando territorial",
     description: DESCRIPCION,
   },
   twitter: {
     card: "summary_large_image",
-    title: "JxR · Comando Territorial",
+    title: "El mapa rosa · Comando territorial",
     description: DESCRIPCION,
   },
 };

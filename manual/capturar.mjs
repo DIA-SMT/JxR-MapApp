@@ -206,7 +206,7 @@ await dormir(2000);
 await capturar("20-bunker-config", { clip: await cajaMain(1100) });
 
 await escribirReact(0, "Concejales 2027");
-await escribirReact(0, "JxR\nFrente Tucumán Primero\nLa Libertad Avanza\nUnidos por Tucumán", "textarea");
+await escribirReact(0, "Nuestra lista\nFrente Tucumán Primero\nLa Libertad Avanza\nUnidos por Tucumán", "textarea");
 await dormir(700);
 await pag.evaluate(() => [...document.querySelectorAll("button")].find((b) => b.textContent.includes("Abrir el búnker"))?.click());
 await esperarTexto("CARGAR TELEGRAMA");

@@ -1,4 +1,4 @@
-# JxR MapApp — Comando Territorial
+# El mapa rosa — Comando territorial
 
 Sistema de gestión territorial electoral de **San Miguel de Tucumán**: un mapa
 comando donde los administradores asignan **distritos** (20) y **circuitos

@@ -93,7 +93,7 @@ export function UsuariosAdmin({ miId }: { miId: string }) {
         <input
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          placeholder="email@jxr.com"
+          placeholder="nombre@correo.com"
           type="email"
           className="min-w-44 flex-1 rounded-xl border border-borde-2 bg-panel-2 px-3 py-2 text-sm outline-none placeholder:text-texto-3 focus:border-rosa/50"
         />

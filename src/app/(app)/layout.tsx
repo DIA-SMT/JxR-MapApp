@@ -2,7 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { BotonSalir } from "@/components/boton-salir";
 import { BotonTema } from "@/components/boton-tema";
-import { LogoJxR } from "@/components/marca";
+import { LogoMapaRosa } from "@/components/marca";
 import { ElenaChat } from "@/components/elena-chat";
 import { NavApp } from "@/components/nav-app";
 import { RegistroErrores } from "@/components/registro-errores";
@@ -27,7 +27,7 @@ export default async function LayoutApp({ children }: { children: React.ReactNod
       <header className="panel-vidrio z-30 flex items-center justify-between gap-2 border-x-0 border-t-0 px-3 py-2 sm:gap-3 sm:px-4">
         <div className="flex min-w-0 items-center gap-3 sm:gap-5">
           <Link href="/" className="shrink-0">
-            <LogoJxR />
+            <LogoMapaRosa />
           </Link>
           <NavApp esSuperadmin={esSuperadmin} puedePresupuesto={habilitado === true} />
         </div>

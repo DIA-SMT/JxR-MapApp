@@ -136,7 +136,7 @@ export function contacto(telefono: string): { tel: string | null; whatsapp: stri
 
 /** Mensaje inicial de WhatsApp, con el contexto de la mesa ya escrito. */
 export function enlaceWhatsApp(base: string, mesa: number, escuela: string, eleccion: string): string {
-  const texto = `Hola, te escribo del comando territorial JxR por la mesa ${mesa} (${escuela}) — ${eleccion}.`;
+  const texto = `Hola, te escribo de El mapa rosa, el comando territorial, por la mesa ${mesa} (${escuela}) — ${eleccion}.`;
   return `${base}?text=${encodeURIComponent(texto)}`;
 }
 
