@@ -19,7 +19,7 @@ const DESCRIPCION =
 
 export const metadata: Metadata = {
   // Base para que los og:image/íconos salgan con URL absoluta en los previews
-  metadataBase: new URL("https://elmaparosa.2-25-185-242.sslip.io"),
+  metadataBase: new URL("https://elmaparosa-2-25-185-242.nip.io"),
   title: { default: "El mapa rosa · Comando territorial", template: "%s · El mapa rosa" },
   description: DESCRIPCION,
   applicationName: "El mapa rosa",
